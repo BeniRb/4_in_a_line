@@ -1,0 +1,67 @@
+.columns-layout {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+.board {
+  display: flex;
+  flex-direction: row;
+  background: #0b4cab;
+  padding: 20px;              
+  border-radius: 20px;
+  gap: 20px;                  
+}
+.column {
+  display: flex;
+  flex-direction: column;
+}
+.cell {
+  width: 63px;
+  height: 63px;
+  background: white;
+  border-radius: 60%;
+  margin: 2px;               
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.disc {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+}
+.disc.red {
+  background: red;
+}
+.disc.yellow {
+  background: yellow;
+}
+.winner {
+  text-align: center;
+  color: white;
+  margin-top: 30px;
+  font-size: 3rem;
+}
+.undo-btn {
+  padding: 14px 26px;
+  margin-top: 10px;
+  margin-left: 10px;
+  border-radius: 10px;
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+  background: rgb(0, 255, 0);
+  color: black;
+  border: none;
+  transition: 0.3s;
+}
+.undo-btn:disabled {
+  background: #444;
+  color: #888;
+  cursor: not-allowed;
+}
+.undo-btn:hover:enabled {
+  background: #ffb84d;
+}
